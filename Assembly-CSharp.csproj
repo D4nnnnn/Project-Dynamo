@@ -10,7 +10,7 @@
     <ProductVersion>10.0.20506</ProductVersion>
     <SchemaVersion>2.0</SchemaVersion>
     <RootNamespace></RootNamespace>
-    <ProjectGuid>{FA775BE0-CC17-8880-9E0F-7DDE08DFCECA}</ProjectGuid>
+    <ProjectGuid>{4BEE5B8E-C309-C90F-F8C9-9E9923A478FF}</ProjectGuid>
     <OutputType>Library</OutputType>
     <AppDesignerFolder>Properties</AppDesignerFolder>
     <AssemblyName>Assembly-CSharp</AssemblyName>
