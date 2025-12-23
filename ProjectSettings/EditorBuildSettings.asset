@@ -5,5 +5,7 @@ EditorBuildSettings:
   m_ObjectHideFlags: 0
   serializedVersion: 2
   m_Scenes: []
-  m_configObjects: {}
+  m_configObjects:
+    com.unity.input.settings: {fileID: 11400000, guid: b550facd488bcb64d962e0bf732fb614, type: 2}
+    com.unity.input.settings.actions: {fileID: -944628639613478452, guid: 1a07c80a566852f46a602a25075fed0f, type: 3}
   m_UseUCBPForAssetBundles: 0
